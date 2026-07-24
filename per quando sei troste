@@ -1,0 +1,21 @@
+<div style="font-family: Arial, sans-serif; padding: 20px; background-color: #fff5f7; text-align: center;">
+    
+    <h1 style="color: #ff4757; margin-bottom: 30px;">Per quando sei troste </h1>
+
+    <!-- Primo messaggio a tendina -->
+    <details style="background: white; padding: 15px; border-radius: 10px; margin-bottom: 15px; cursor: pointer; text-align: left; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+        <summary style="font-weight: bold; color: #ff4757;"> Apri questo se hai bisogno di sentirti stretta a me</summary>
+        <p style="margin-top: 10px; color: #333; line-height: 1.5;">
+            Cecia mia, dicordati che noi siamo forti forti anzi fortissime, soprattutto quando siamo l'una tra le braccia dell'altra. 
+        </p>
+    </details>
+
+    <!-- Secondo messaggio a tendina -->
+    <details style="background: white; padding: 15px; border-radius: 10px; margin-bottom: 15px; cursor: pointer; text-align: left; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+        <summary style="font-weight: bold; color: #ff4757;"> Apri questo per ricordarti quanto vali</summary>
+        <p style="margin-top: 10px; color: #333; line-height: 1.5;">
+            Per me cecia, sei la migliore in tutto e per tutto, ci sono io a ricordarti che tu non equivali ad un voto o ad una trottola col filo interno,capito? Bensi tu vali quanto tutto l'impegno e la bravura che ci metti!! ti amo
+        </p>
+    </details>
+
+</div>
